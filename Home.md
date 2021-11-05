@@ -1,6 +1,6 @@
 Documentation: 
 
-Proyecto 2 - BST Calculator
+Proyecto 2 - Evaluacion de expresiones matematicas
 
 Algoritmos y Estructuras de Datos I
 
