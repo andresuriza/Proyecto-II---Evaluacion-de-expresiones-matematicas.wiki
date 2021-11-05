@@ -1,1 +1,1 @@
-![](https://github.com/andresuriza/Proyecto-2--BST-Calculator/tree/main/images)
+![](https://github.com/andresuriza/Proyecto-2--BST-Calculator/blob/main/images/Proyecto%202%20UML.png)
